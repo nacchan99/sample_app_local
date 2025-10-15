@@ -4,7 +4,7 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 ruby '3.2.9'
 
 gem 'bootsnap',        '1.18.0', require: false
-gem 'concurrent-ruby', '1.3.4'
+gem 'concurrent-ruby', '1.3.5'
 gem 'importmap-rails', '1.1.5'
 gem 'jbuilder',        '2.14.1'
 gem 'puma',            '6.6.1'
