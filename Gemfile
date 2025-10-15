@@ -3,7 +3,7 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
 ruby '3.2.9'
 
-gem 'bootsnap',        '1.18.0', require: false
+gem 'bootsnap',        '1.18.6', require: false
 gem 'concurrent-ruby', '1.3.4'
 gem 'importmap-rails', '1.1.5'
 gem 'jbuilder',        '2.14.1'
